@@ -1,0 +1,14 @@
+# Model files (downloaded on first run)
+*.caffemodel
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
